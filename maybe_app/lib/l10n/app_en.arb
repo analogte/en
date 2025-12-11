@@ -1,0 +1,158 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Maybe Finance",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+
+  "welcome": "Welcome",
+  "welcomeBack": "Welcome back",
+  "getStarted": "Get Started",
+
+  "login": "Login",
+  "logout": "Logout",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "forgotPassword": "Forgot Password?",
+  "dontHaveAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+  "signUp": "Sign Up",
+  "signIn": "Sign In",
+
+  "dashboard": "Dashboard",
+  "accounts": "Accounts",
+  "transactions": "Transactions",
+  "budget": "Budget",
+  "investments": "Investments",
+  "settings": "Settings",
+  "profile": "Profile",
+
+  "totalBalance": "Total Balance",
+  "assets": "Assets",
+  "liabilities": "Liabilities",
+  "netWorth": "Net Worth",
+  "income": "Income",
+  "expenses": "Expenses",
+
+  "accountTypes": "Account Types",
+  "checking": "Checking",
+  "savings": "Savings",
+  "creditCard": "Credit Card",
+  "investment": "Investment",
+  "loan": "Loan",
+  "property": "Property",
+  "vehicle": "Vehicle",
+  "crypto": "Cryptocurrency",
+  "otherAsset": "Other Asset",
+  "otherLiability": "Other Liability",
+
+  "addAccount": "Add Account",
+  "editAccount": "Edit Account",
+  "deleteAccount": "Delete Account",
+  "accountName": "Account Name",
+  "accountBalance": "Account Balance",
+  "currency": "Currency",
+
+  "addTransaction": "Add Transaction",
+  "editTransaction": "Edit Transaction",
+  "deleteTransaction": "Delete Transaction",
+  "transactionDate": "Date",
+  "transactionAmount": "Amount",
+  "transactionName": "Name",
+  "transactionDescription": "Description",
+  "transactionNotes": "Notes",
+  "category": "Category",
+  "merchant": "Merchant",
+  "tags": "Tags",
+
+  "search": "Search",
+  "filter": "Filter",
+  "sort": "Sort",
+  "all": "All",
+  "today": "Today",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "thisYear": "This Year",
+  "custom": "Custom",
+
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "confirm": "Confirm",
+  "close": "Close",
+  "done": "Done",
+  "next": "Next",
+  "back": "Back",
+  "retry": "Retry",
+
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "noData": "No data available",
+  "noTransactions": "No transactions yet",
+  "noAccounts": "No accounts yet",
+
+  "language": "Language",
+  "theme": "Theme",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "systemDefault": "System Default",
+  "notifications": "Notifications",
+  "security": "Security",
+  "privacy": "Privacy",
+  "about": "About",
+  "help": "Help",
+  "support": "Support",
+  "version": "Version",
+
+  "deleteConfirmTitle": "Delete Confirmation",
+  "deleteConfirmMessage": "Are you sure you want to delete this item?",
+  "logoutConfirmTitle": "Logout",
+  "logoutConfirmMessage": "Are you sure you want to logout?",
+
+  "errorNetwork": "Network error. Please check your connection.",
+  "errorServer": "Server error. Please try again later.",
+  "errorUnauthorized": "Session expired. Please login again.",
+  "errorInvalidCredentials": "Invalid email or password.",
+  "errorEmailRequired": "Email is required",
+  "errorPasswordRequired": "Password is required",
+  "errorInvalidEmail": "Please enter a valid email",
+  "errorPasswordTooShort": "Password must be at least 8 characters",
+  "errorPasswordMismatch": "Passwords do not match",
+
+  "syncInProgress": "Syncing...",
+  "syncComplete": "Sync complete",
+  "lastSync": "Last sync: {time}",
+  "@lastSync": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+
+  "amountFormat": "{amount}",
+  "@amountFormat": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+
+  "itemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@itemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
